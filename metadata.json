@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Image Studio",
+  "description": "An advanced AI-powered image generation and editing suite utilizing Gemini 2.5 Flash and Gemini 3 Pro models for high-fidelity creations and smart edits.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
